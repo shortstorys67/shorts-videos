@@ -3,3 +3,5 @@ pipeline/*/*.wav
 pipeline/*/video_raw.mp4
 pipeline/*/final.mp4
 pipeline/*/render.log
+__pycache__/
+pipeline/*/thumb.jpg
