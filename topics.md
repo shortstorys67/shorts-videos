@@ -4,3 +4,4 @@
 |---|---|---|---|---|
 | 2026-11-28 | Schiefer Turm von Pisa (Krieg rettete ihn, Mussolinis Zement, Glocken, Rettung 1990–2001) | 66 s | Testvideo | – |
 | 2026-11-28 | Weihnachtsfrieden 1914 (Fußball im Niemandsland) | 64 s | Start der Weihnachtssaison auf TikTok | 18138983740792379 |
+| 2026-11-28 | Der erste Adventskranz (Wichern, Rauhes Haus 1839, Wagenrad mit über 20 Kerzen) | 68 s | 1. Advent am 29.11.2026 | 18003058065040584 |
