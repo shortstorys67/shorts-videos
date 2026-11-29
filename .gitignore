@@ -5,3 +5,4 @@ pipeline/*/final.mp4
 pipeline/*/render.log
 __pycache__/
 pipeline/*/thumb.jpg
+pipeline/voices/
