@@ -1,0 +1,9 @@
+# Barbarazweige – warum ein kahler Zweig an Weihnachten blüht (67 s)
+Trend-Anlass: Barbaratag am 4. Dezember 2026 (Zweige schneiden), aktuelle Ratgeber-Artikel (Utopia 30.11.2026); milder Frühwinter → Gefrierfach-Trick.
+Quellen:
+- NABU „Barbaratag: So gibt es ein Blütenwunder an Weihnachten“: Legende (Nikomedien, um 300, Vater, Kirschzweig im Kleid, Wasser, Blüte am Hinrichtungstag), 4.12., Glück, Kirsche/Apfel u. a., Kältereiz – „einige wenige Frosttage“, ohne Frost 1–2 Tage ins Gefrierfach, lauwarmes Wasser, „drei Wochen bis Weihnachten“. https://www.nabu.de/aktiv-werden/tipps-und-anleitungen/nachhaltig-feiern/barbaratag-so-gibt-es-ein-bluetenwunder-an-weihnachten
+- Ökotest „Barbarazweige schneiden: So blühen sie an Weihnachten“: Legende, Glück, Kirsche/Forsythie, intensiver Kältereiz, ohne Frost eine Nacht in die Gefriertruhe, ca. drei Wochen bis zur Blüte, Bauernregel „Knospen an St. Barbara, sind zum Christfest Blüten da“. https://www.oekotest.de/freizeit-technik/Barbarazweige-schneiden-So-bluehen-sie-an-Weihnachten_13353_1.html
+- Utopia (30.11.2026): Legende (Hinrichtungstag), Kirsche/Apfel/Forsythie, bei milden Temperaturen etwa einen Tag Tiefkühltruhe, dann lauwarmes Wasser. https://utopia.de/ratgeber/am-4-dezember-schneiden-so-bluehen-barbarazweige-puenktlich-zum-fest
+- Heidelberg24/wa.de: Legende, 4.12., Glück, Bauernregel, lauwarmes Wasser. https://www.heidelberg24.de/verbraucher/barbarazweige-als-brauch-was-sich-hinter-der-tradition-verbirgt-zr-94063864.html
+- Spektrum Lexikon der Biologie „Knospenruhe“ (Winterruhe der Knospen, durch Kälte aufgehoben). https://www.spektrum.de/lexikon/biologie/knospenruhe/36492
+Hinweis: Barbara-Geschichte im Video ausdrücklich als Legende („so heißt es“) erzählt. Musik: eigene Spieluhr-Komposition (synthetisiert), SFX synthetisiert.
