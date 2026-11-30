@@ -7,3 +7,5 @@
 | 2026-11-28 | Der erste Adventskranz (Wichern, Rauhes Haus 1839, Wagenrad mit über 20 Kerzen) | 68 s | 1. Advent am 29.11.2026 | 18003058065040584 |
 | 2026-11-29 | Die erste Christbaumkugel (Lauscha, Glas-Äpfel aus Armut, Bestellung 1848, Blei→Silbernitrat, Woolworth ~1880) | 69 s | 1. Advent – Baum-schmücken-Wochenende | 17917388493658104 |
 | 2026-11-29 | Der erste Adventskalender (Gerhard Lang, Mutter: 24 Kekse auf Karton, Druck 1908, Türchen/Schokolade 1920er, NS-Verbot, weltweit) | 66 s | 1. Dezember / erstes Türchen; Adventskalender-Hype (Legami 2026 vergriffen) | 17980864623153935 |
+| 2026-11-30 | Christstollen & Butterbrief (Butterverbot im Advent, Kurfürst Ernst/Albrecht, Papst Innozenz VIII. 1491, Freiberger Dom, Riesenstollen 1730, heute Butter-Pflicht) | 68 s | Advent-Backzeit, Dresdner Stollenfest 05.12. | – (Posting blockiert, manuell) |
+| 2026-11-30 | Die erste elektrische Lichterkette (Kerzenbrände, Edward Johnson 1882, 80 Birnen von Hand, Fertigketten 1903, 150 Mio./Jahr USA) | 63 s | Lichterketten aufhängen nach 1. Advent | – (Posting blockiert, manuell) |
