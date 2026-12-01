@@ -1,0 +1,10 @@
+# Stille Nacht – das Welthit-Lied, dessen Erfinder niemand kannte (65 s)
+Trend-Anlass: Start der Weihnachtslieder-Saison (1. Dezember, Advent); „Stille Nacht“ gilt als beliebtestes Weihnachtslied der Deutschen (Statista-Ranking „Die beliebtesten Weihnachtslieder“); 208. Jahrestag der Uraufführung am 24.12.
+Quellen:
+- Stille-Nacht-Gesellschaft, Zeittafel: Gedicht 1816 Mariapfarr; Uraufführung 24.12.1818 St. Nikola Oberndorf nach der Christmette; Friese-Druck Leipzig/Dresden um 1833 ohne Urheber; Rainer-Sänger 1839 New York; 1854 Anfrage der Königlich-Preußischen Hofkapelle bei St. Peter in Salzburg; Grubers „Authentische Veranlassung“ 30.12.1854 – Original verschollen; Mohr † 4.12.1848 Wagrain. https://www.stillenacht.at/assets/files/media/research-timtetable/Stille-Nacht-Zeittafel.pdf
+- DPMA „Marken mit Geschichte: Stille Nacht“: 1816 Mariapfarr, Gitarre als Wirtshausinstrument, Mäuse-Orgel nur Anekdote, Anfrage auf Veranlassung Friedrich Wilhelms IV., bis zu 300 Übersetzungen, 6 Strophen, UNESCO 2011. https://dpma.de/dpma/veroeffentlichungen/meilensteine/markenmitgeschichten/stillenacht/index.html
+- SalzburgerLand „Verbreitung“: Zillertaler Sängerfamilien Rainer/Strasser, Hofkapelle hielt Michael Haydn für den Komponisten, über 300 Sprachen und Dialekte, Weihnachtsfrieden 1914 an der Westfront. https://www.salzburgerland.com/de/verbreitung/
+- Smithsonian Magazine „Silent Night celebrates its bicentennial“: Gitarre, Mohr (Gitarre) und Gruber, Rainer-Tour USA 1839, Haydn-Zuschreibung. https://www.smithsonianmag.com/smart-news/silent-night-celebrates-its-bicentennial-180971044/
+- Salzburger Nachrichten „So entstand Stille Nacht“: https://www.sn.at/hintergrund/so-entstand-stille-nacht-art-572072
+Hinweise: Mohr war 1816 24 Jahre alt (geb. 11.12.1792). Stimmlagen-Verteilung bei der Uraufführung ist in den Quellen widersprüchlich → im Video nur „Mohr spielt Gitarre“. Orgelbauer Mauracher bewusst weggelassen (Weg nicht eindeutig belegt). „fast vierzig Jahre“ = 1818→1854 (36 Jahre).
+Musik: Melodie „Stille Nacht“ (F. X. Gruber, 1818, gemeinfrei) selbst synthetisiert (Spieluhr + gezupfte Gitarre); SFX synthetisiert.
